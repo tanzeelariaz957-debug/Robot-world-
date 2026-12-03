@@ -1,0 +1,11 @@
+{
+  "name": "robot-world",
+  "version": "1.0.0",
+  "description": "ROBOT WORLD - an interactive educational website about robots for Grade 1-5 children",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "license": "MIT"
+}
